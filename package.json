@@ -1,0 +1,8 @@
+{
+  "name": "portfolio-audit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static portfolio audit: SEO, accessibility, performance and security",
+  "scripts": { "test": "node test.js", "audit": "node audit.js", "report": "node report-html.js" },
+  "engines": { "node": ">=18" }
+}
